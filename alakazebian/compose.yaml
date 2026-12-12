@@ -7,7 +7,7 @@ services:
   # https://github.com/Tautulli/Tautulli/wiki/Installation#using-docker-compose
   tautulli:
     # https://github.com/Tautulli/Tautulli/releases
-    image: ghcr.io/tautulli/tautulli:v2.17.2
+    image: ghcr.io/tautulli/tautulli:v2.19.2@sha256:ace097d989148687f565cf752fb587fba98e2fdda45448667e8ab3f95322b811
     container_name: tautulli
     restart: unless-stopped
     volumes:
